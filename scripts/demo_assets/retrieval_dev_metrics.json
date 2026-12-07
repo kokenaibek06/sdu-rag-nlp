@@ -1,0 +1,80 @@
+{
+  "experiment": "BM25 and multilingual E5 retrieval on SDU Dev",
+  "split": "dev",
+  "documents": 79,
+  "chunks": 441,
+  "questions": 20,
+  "snapshot_date": "2026-12-05",
+  "shared_config": {
+    "chunk_words": 200,
+    "overlap_words": 40
+  },
+  "bm25_config": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "embeddings": {
+    "model": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "passages_sha256": "26728c3fcb6462aac5e157a148ba8761e03b46508f76750567a9e9528fd963ae",
+    "questions_sha256": "b2988fe0d57c7da836d55e397841880ba8fdc95513d655dbb7fb6c1a34851c80",
+    "device": "cpu",
+    "passages": 441,
+    "questions": 20,
+    "dimension": 768,
+    "max_tokens": 512,
+    "truncated_passages": 22,
+    "truncated_questions": 0
+  },
+  "inputs_sha256": {
+    "corpus.jsonl": "457c71d6423d259347f52dd4524a959a8526019e3b5619e5bd8bb38501616f09",
+    "dev_questions.jsonl": "e3325e9e895dd1ed53183b23d16fe4ddb1fbda595f6a6cf23b114e7b5be35240",
+    "dev_answer_key.jsonl": "a2f375ba0cbc478498f8d5cbb85e96413a7035ba73f2fd894f38db0ed21c842f"
+  },
+  "metrics": {
+    "BM25": {
+      "hit_rate_at_1": {
+        "hits": 12,
+        "total": 20,
+        "rate": 0.6
+      },
+      "hit_rate_at_3": {
+        "hits": 17,
+        "total": 20,
+        "rate": 0.85
+      },
+      "hit_rate_at_5": {
+        "hits": 17,
+        "total": 20,
+        "rate": 0.85
+      },
+      "evidence_in_top_5": {
+        "hits": 15,
+        "total": 20,
+        "rate": 0.75
+      }
+    },
+    "E5": {
+      "hit_rate_at_1": {
+        "hits": 16,
+        "total": 20,
+        "rate": 0.8
+      },
+      "hit_rate_at_3": {
+        "hits": 19,
+        "total": 20,
+        "rate": 0.95
+      },
+      "hit_rate_at_5": {
+        "hits": 20,
+        "total": 20,
+        "rate": 1.0
+      },
+      "evidence_in_top_5": {
+        "hits": 17,
+        "total": 20,
+        "rate": 0.85
+      }
+    }
+  }
+}

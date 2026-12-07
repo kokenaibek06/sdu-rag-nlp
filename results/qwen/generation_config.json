@@ -1,0 +1,19 @@
+{
+  "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+  "weights_sha256": {
+    "model.safetensors": "f212cf6fb9923281a09c135e05d43a052ee5ef7121f5b1dc0b0fb2de80f97cfd"
+  },
+  "backend": "mlx",
+  "backend_versions": {
+    "mlx": "0.32.4",
+    "mlx_lm": "0.31.3"
+  },
+  "top_k": 3,
+  "max_new_tokens": 96,
+  "decoding": "greedy",
+  "split": "test",
+  "frozen_prompts_sha256": "287c25363254293230965d578d6b7d6f4489495027a3dcf5d33a5bf82201ac78",
+  "mode": "serial",
+  "batch_size": 1,
+  "timing": "wall_seconds_per_answer"
+}

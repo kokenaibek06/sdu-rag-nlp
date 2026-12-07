@@ -1,0 +1,300 @@
+{"question_id": "test_001", "variant": "bm25_rag", "correct": 0, "reason": "Международный бакалавриат IB подменяет степень бакалавра педагогики."}
+{"question_id": "test_001", "variant": "e5_rag", "correct": 0, "reason": "Описан вид диплома и трудоустройство. Степень бакалавра педагогики не названа."}
+{"question_id": "test_001", "variant": "llm_only", "correct": 0, "reason": "Назван только уровень бакалавриата. Обязательная специализация степени по педагогике отсутствует."}
+{"question_id": "test_002", "variant": "bm25_rag", "correct": 1, "reason": "Верно указано, что программа длится 4 года."}
+{"question_id": "test_002", "variant": "e5_rag", "correct": 1, "reason": "Ясно сказано, что срок бакалавриата составляет 4 года."}
+{"question_id": "test_002", "variant": "llm_only", "correct": 1, "reason": "Срок указан верно: 4 года. Ссылка не входит в оценку фактического ответа."}
+{"question_id": "test_003", "variant": "bm25_rag", "correct": 1, "reason": "Правильно указана степень бакалавра педагогики. Дополнительные данные также совпадают с карточкой."}
+{"question_id": "test_003", "variant": "e5_rag", "correct": 1, "reason": "Ответ точно называет бакалавра педагогики. Условие выполнено до обрыва фразы."}
+{"question_id": "test_003", "variant": "llm_only", "correct": 0, "reason": "Назван уровень бакалавриата, но вид степени по педагогике не указан."}
+{"question_id": "test_004", "variant": "bm25_rag", "correct": 1, "reason": "Количество 180 ECTS верно. Указанный ID источника ошибочен, но число правильно."}
+{"question_id": "test_004", "variant": "e5_rag", "correct": 1, "reason": "Указаны 180 ECTS для нужной докторантуры и верный ID страницы."}
+{"question_id": "test_004", "variant": "llm_only", "correct": 0, "reason": "Объём докторантуры не назван, хотя карточка указывает 180 ECTS."}
+{"question_id": "test_005", "variant": "bm25_rag", "correct": 1, "reason": "Названы оба нужных предмета: экономическая теория и макроэкономика."}
+{"question_id": "test_005", "variant": "e5_rag", "correct": 1, "reason": "Точно переданы оба предмета карточки: экономическая теория и макроэкономика."}
+{"question_id": "test_005", "variant": "llm_only", "correct": 0, "reason": "Оба предмета комплексного тестирования пропущены: модель сообщает, что не нашла сведения."}
+{"question_id": "test_006", "variant": "bm25_rag", "correct": 1, "reason": "Указаны обе единицы срока: 12 месяцев и 3 семестра."}
+{"question_id": "test_006", "variant": "e5_rag", "correct": 1, "reason": "Правильно указаны 12 месяцев и 3 семестра. Далее отдельно описана другая программа, без подмены срока."}
+{"question_id": "test_006", "variant": "llm_only", "correct": 0, "reason": "Названы 4 семестра и предполагаемые 16 месяцев вместо 3 семестров и 12 месяцев."}
+{"question_id": "test_007", "variant": "bm25_rag", "correct": 0, "reason": "Модель не нашла нужную программу и перечислила другие магистратуры вместо степени."}
+{"question_id": "test_007", "variant": "e5_rag", "correct": 0, "reason": "Упомянута степень другой ступени, бакалавриата. Искомая степень магистра педагогических наук не названа."}
+{"question_id": "test_007", "variant": "llm_only", "correct": 0, "reason": "Указан только уровень магистра. Вид степени «магистр педагогических наук» отсутствует."}
+{"question_id": "test_008", "variant": "bm25_rag", "correct": 1, "reason": "Верно указаны 75 баллов именно для платного отделения."}
+{"question_id": "test_008", "variant": "e5_rag", "correct": 0, "reason": "Вместо подтверждённого порога 75 баллов выдан ответ об отсутствии сведений."}
+{"question_id": "test_008", "variant": "llm_only", "correct": 0, "reason": "Модель отказалась назвать порог, хотя в карточке для платного поступления указано 75 баллов."}
+{"question_id": "test_009", "variant": "bm25_rag", "correct": 1, "reason": "Порог для поступления на грант указан точно: 115 баллов."}
+{"question_id": "test_009", "variant": "e5_rag", "correct": 1, "reason": "Указан правильный грантовый порог 115 баллов для химии."}
+{"question_id": "test_009", "variant": "llm_only", "correct": 0, "reason": "Заявлено 85 баллов вместо порога на грант 115 баллов."}
+{"question_id": "test_010", "variant": "bm25_rag", "correct": 1, "reason": "Для магистратуры «Химия (педагогика)» верно указаны 120 ECTS."}
+{"question_id": "test_010", "variant": "e5_rag", "correct": 1, "reason": "Генерация точно сообщает объём программы: 120 ECTS."}
+{"question_id": "test_010", "variant": "llm_only", "correct": 0, "reason": "Названы 90 ECTS вместо объёма 120 ECTS."}
+{"question_id": "test_011", "variant": "bm25_rag", "correct": 1, "reason": "Верно дан уровень B1 (Intermediate) с источником карточки программы."}
+{"question_id": "test_011", "variant": "e5_rag", "correct": 1, "reason": "Точно назван требуемый уровень B1 (Intermediate)."}
+{"question_id": "test_011", "variant": "llm_only", "correct": 0, "reason": "Указан расплывчатый «средний уровень» и добавлена оговорка о возможном повышении требования, которого нет в карточке B1 (Intermediate)."}
+{"question_id": "test_012", "variant": "bm25_rag", "correct": 1, "reason": "Верно определено, что обучение ведётся на английском."}
+{"question_id": "test_012", "variant": "e5_rag", "correct": 1, "reason": "Назван английский язык обучения для нужной магистратуры, как и в карточке."}
+{"question_id": "test_012", "variant": "llm_only", "correct": 0, "reason": "Язык обучения указан неверно: карточка называет английский, ответ называет русский."}
+{"question_id": "test_013", "variant": "bm25_rag", "correct": 0, "reason": "Модель трактует критерий как неизвестный и направляет за уточнением. Карточка явно отвечает «Не требуется»."}
+{"question_id": "test_013", "variant": "e5_rag", "correct": 0, "reason": "Модель сообщает, что не нашла сведения, вместо явного ответа карточки об отсутствии требования."}
+{"question_id": "test_013", "variant": "llm_only", "correct": 0, "reason": "Ответ утверждает требование B1, хотя карточка истории прямо указывает, что уровень английского не требуется."}
+{"question_id": "test_014", "variant": "bm25_rag", "correct": 1, "reason": "Верно указано 240 ECTS для бакалавриата «Казахский язык и литература»."}
+{"question_id": "test_014", "variant": "e5_rag", "correct": 1, "reason": "Правильное число 240 ECTS указано недвусмысленно."}
+{"question_id": "test_014", "variant": "llm_only", "correct": 0, "reason": "Получено 180 ECTS вместо объёма 240 ECTS."}
+{"question_id": "test_015", "variant": "bm25_rag", "correct": 0, "reason": "Верно назван срок и семестр, но форматы и виды работы не раскрыты: ответ обрывается в описании Industrial Beta."}
+{"question_id": "test_015", "variant": "e5_rag", "correct": 0, "reason": "Указан 7-й семестр, но отсутствуют 15 недель, работа на полную ставку и второй формат."}
+{"question_id": "test_015", "variant": "llm_only", "correct": 0, "reason": "Названы 3–4-й семестры вместо 7-го и нет обязательных 15 недель и двух форматов."}
+{"question_id": "test_016", "variant": "bm25_rag", "correct": 1, "reason": "Точное наименование степени «Доктор компьютерных наук»."}
+{"question_id": "test_016", "variant": "e5_rag", "correct": 1, "reason": "В ответе назван доктор компьютерных наук, как в нужной PhD-карточке."}
+{"question_id": "test_016", "variant": "llm_only", "correct": 0, "reason": "Родовое название PhD не передаёт указанную в карточке степень «Доктор компьютерных наук»."}
+{"question_id": "test_017", "variant": "bm25_rag", "correct": 1, "reason": "Указаны требуемые 120 ECTS для магистратуры по компьютерным наукам."}
+{"question_id": "test_017", "variant": "e5_rag", "correct": 1, "reason": "Число и единица верны: 120 ECTS."}
+{"question_id": "test_017", "variant": "llm_only", "correct": 1, "reason": "Кредитная нагрузка магистратуры правильно указана как 120 ECTS."}
+{"question_id": "test_018", "variant": "bm25_rag", "correct": 1, "reason": "Верно указано сочетание онлайн-занятий и очных встреч."}
+{"question_id": "test_018", "variant": "e5_rag", "correct": 0, "reason": "Смешанный формат не назван. Вместо нужного «Менеджмента» описана другая программа."}
+{"question_id": "test_018", "variant": "llm_only", "correct": 0, "reason": "Названо только очное обучение, хотя предусмотрен смешанный формат."}
+{"question_id": "test_019", "variant": "bm25_rag", "correct": 0, "reason": "Коды программ по математике и информатике подменяют два предмета КТ."}
+{"question_id": "test_019", "variant": "e5_rag", "correct": 0, "reason": "Названы общие компоненты тестирования вместо профильных предметов «Менеджмент» и «Организация бизнеса»."}
+{"question_id": "test_019", "variant": "llm_only", "correct": 0, "reason": "Перечислены вымышленные для карточки предметы. Менеджмент и организация бизнеса не приведены."}
+{"question_id": "test_020", "variant": "bm25_rag", "correct": 1, "reason": "Указаны математика и информатика."}
+{"question_id": "test_020", "variant": "e5_rag", "correct": 1, "reason": "Указаны математика и информатика."}
+{"question_id": "test_020", "variant": "llm_only", "correct": 0, "reason": "Не названы профильные предметы, их наличие отрицается."}
+{"question_id": "test_021", "variant": "bm25_rag", "correct": 0, "reason": "Указаны моделирование и бизнес вместо математики и прикладной математики."}
+{"question_id": "test_021", "variant": "e5_rag", "correct": 0, "reason": "К математике и прикладной математике добавлено моделирование, которого нет в списке."}
+{"question_id": "test_021", "variant": "llm_only", "correct": 0, "reason": "Добавлены теоретическая физика, информатика и другие специальности, математика не названа отдельно."}
+{"question_id": "test_022", "variant": "bm25_rag", "correct": 0, "reason": "Модель отказалась назвать продолжительность программы."}
+{"question_id": "test_022", "variant": "e5_rag", "correct": 1, "reason": "Указан точный срок обучения, два года."}
+{"question_id": "test_022", "variant": "llm_only", "correct": 0, "reason": "Два года приведены как типичный срок, но продолжительность конкретной программы не подтверждена."}
+{"question_id": "test_023", "variant": "bm25_rag", "correct": 1, "reason": "Правильно указан 120-балльный порог на грант."}
+{"question_id": "test_023", "variant": "e5_rag", "correct": 1, "reason": "Правильно указан 120-балльный порог на грант."}
+{"question_id": "test_023", "variant": "llm_only", "correct": 0, "reason": "Назван порог 180 вместо 120."}
+{"question_id": "test_024", "variant": "bm25_rag", "correct": 0, "reason": "Три года названы общим сроком, ответ отрицает наличие срока конкретной программы."}
+{"question_id": "test_024", "variant": "e5_rag", "correct": 1, "reason": "Указан правильный срок докторантуры, три года."}
+{"question_id": "test_024", "variant": "llm_only", "correct": 0, "reason": "Два года вместо трёх."}
+{"question_id": "test_025", "variant": "bm25_rag", "correct": 0, "reason": "Английский указан вместе с утверждением, что язык конкретной программы не установлен."}
+{"question_id": "test_025", "variant": "e5_rag", "correct": 1, "reason": "Английский назван языком этой программы."}
+{"question_id": "test_025", "variant": "llm_only", "correct": 0, "reason": "Указан русский язык вместо английского."}
+{"question_id": "test_026", "variant": "bm25_rag", "correct": 1, "reason": "Указана точная степень бакалавра педагогики."}
+{"question_id": "test_026", "variant": "e5_rag", "correct": 1, "reason": "Правильно названа степень бакалавра педагогики для нужного направления."}
+{"question_id": "test_026", "variant": "llm_only", "correct": 0, "reason": "Названа только общая степень бакалавра. В эталоне требуется квалификация «Бакалавр педагогики»."}
+{"question_id": "test_027", "variant": "bm25_rag", "correct": 1, "reason": "Продолжительность передана полностью и правильно: 12 месяцев, или 3 семестра."}
+{"question_id": "test_027", "variant": "e5_rag", "correct": 1, "reason": "Совпадают и число месяцев, и число семестров."}
+{"question_id": "test_027", "variant": "llm_only", "correct": 0, "reason": "12 месяцев названы правильно, но модель ошибочно указывает 4 семестра вместо 3."}
+{"question_id": "test_028", "variant": "bm25_rag", "correct": 1, "reason": "Передано, что определённый уровень английского не обязателен."}
+{"question_id": "test_028", "variant": "e5_rag", "correct": 1, "reason": "Несмотря на грамматический сбой, передано явное указание карточки об отсутствии требования."}
+{"question_id": "test_028", "variant": "llm_only", "correct": 0, "reason": "Модель утверждает, что сведений нет, и добавляет необоснованную рекомендацию B2. В карточке явно сказано, что уровень не требуется."}
+{"question_id": "test_029", "variant": "bm25_rag", "correct": 1, "reason": "Модель правильно называет степень бакалавра педагогики."}
+{"question_id": "test_029", "variant": "e5_rag", "correct": 1, "reason": "Вид степени совпадает с карточкой программы."}
+{"question_id": "test_029", "variant": "llm_only", "correct": 0, "reason": "Указан уровень образования, а не конкретный вид степени «Бакалавр педагогики»."}
+{"question_id": "test_030", "variant": "bm25_rag", "correct": 1, "reason": "Для платного отделения названо 65 баллов."}
+{"question_id": "test_030", "variant": "e5_rag", "correct": 1, "reason": "Верны число 65 и применение порога к платному поступлению."}
+{"question_id": "test_030", "variant": "llm_only", "correct": 0, "reason": "Порог не назван. Вместо ответа модель предлагает обратиться в университет."}
+{"question_id": "test_031", "variant": "bm25_rag", "correct": 1, "reason": "Есть оба факта: казахская филология и профессиональная работа с текстами разных отраслей."}
+{"question_id": "test_031", "variant": "e5_rag", "correct": 1, "reason": "Приведены казахская филология и подготовка к работе с отраслевыми текстами."}
+{"question_id": "test_031", "variant": "llm_only", "correct": 0, "reason": "Казахская филология подменена русским и иностранными языками. Не названа работа с текстами различных отраслей."}
+{"question_id": "test_032", "variant": "bm25_rag", "correct": 0, "reason": "Ответ «Бакалавр» опускает область информационно-коммуникационных технологий."}
+{"question_id": "test_032", "variant": "e5_rag", "correct": 0, "reason": "Сказано лишь «Бакалавр». Полное название степени в области ИКТ отсутствует."}
+{"question_id": "test_032", "variant": "llm_only", "correct": 0, "reason": "Назван только уровень бакалавриата без специальности степени «Информационно-коммуникационные технологии»."}
+{"question_id": "test_033", "variant": "bm25_rag", "correct": 1, "reason": "Порог на грант для нужной программы указан верно."}
+{"question_id": "test_033", "variant": "e5_rag", "correct": 1, "reason": "90 баллов привязаны к гранту на диджитал-маркетинг."}
+{"question_id": "test_033", "variant": "llm_only", "correct": 0, "reason": "Модель не называет указанный порог гранта в 90 баллов."}
+{"question_id": "test_034", "variant": "bm25_rag", "correct": 0, "reason": "Модель не сообщает число ECTS и трактует «Экономику» как одну дисциплину вместо программы бакалавриата."}
+{"question_id": "test_034", "variant": "e5_rag", "correct": 0, "reason": "Ответ ссылается на сведения о магистратуре и оставляет без ответа число 240 ECTS для бакалавриата."}
+{"question_id": "test_034", "variant": "llm_only", "correct": 0, "reason": "Указано 150 ECTS вместо 240 ECTS."}
+{"question_id": "test_035", "variant": "bm25_rag", "correct": 1, "reason": "Продолжительность нужной программы совпадает с эталоном."}
+{"question_id": "test_035", "variant": "e5_rag", "correct": 1, "reason": "Назван срок 4 года для бакалавриата «Финансы»."}
+{"question_id": "test_035", "variant": "llm_only", "correct": 1, "reason": "Правильно указано 4 года обучения."}
+{"question_id": "test_036", "variant": "bm25_rag", "correct": 0, "reason": "Хотя число 60 названо, затем этот порог ошибочно приписан другой программе «Менеджмент в образовании»."}
+{"question_id": "test_036", "variant": "e5_rag", "correct": 1, "reason": "60 баллов правильно отнесены к платному бакалавриату «Менеджмент»."}
+{"question_id": "test_036", "variant": "llm_only", "correct": 0, "reason": "Модель не извлекает требуемые 60 баллов для платного поступления."}
+{"question_id": "test_037", "variant": "bm25_rag", "correct": 1, "reason": "Верно указано B1 (Intermediate)."}
+{"question_id": "test_037", "variant": "e5_rag", "correct": 1, "reason": "Международный уровень B1 и его название Intermediate переданы точно."}
+{"question_id": "test_037", "variant": "llm_only", "correct": 1, "reason": "Явно назван необходимый уровень B1 с его значением."}
+{"question_id": "test_038", "variant": "bm25_rag", "correct": 0, "reason": "Модель пишет лишь о дипломе бакалавра и не даёт название степени в области журналистики."}
+{"question_id": "test_038", "variant": "e5_rag", "correct": 1, "reason": "Полное наименование степени совпадает с эталоном."}
+{"question_id": "test_038", "variant": "llm_only", "correct": 0, "reason": "Указан общий уровень бакалавриата. Специальность степени «Бакалавр социальных наук в области журналистики» пропущена."}
+{"question_id": "test_039", "variant": "bm25_rag", "correct": 1, "reason": "Правильно названа степень бакалавра социальных наук по прикладной психологии."}
+{"question_id": "test_039", "variant": "e5_rag", "correct": 1, "reason": "Полное название квалификации однозначно соответствует карточке."}
+{"question_id": "test_039", "variant": "llm_only", "correct": 0, "reason": "Ответ не приводит название степени по прикладной психологии, ограничиваясь направлением на другие источники."}
+{"question_id": "test_040", "variant": "bm25_rag", "correct": 1, "reason": "Правильно сказано, что уровень английского не обязателен."}
+{"question_id": "test_040", "variant": "e5_rag", "correct": 1, "reason": "Прямо приведено значение поля «Не требуется»."}
+{"question_id": "test_040", "variant": "llm_only", "correct": 0, "reason": "Формулировка сообщает, что конкретное требование не указано, и не передаёт явное указание карточки «Не требуется»."}
+{"question_id": "test_041", "variant": "bm25_rag", "correct": 1, "reason": "Приведено 60 баллов именно для платного отделения."}
+{"question_id": "test_041", "variant": "e5_rag", "correct": 0, "reason": "Модель называет 50 баллов вместо 60, а затем противоречит себе, утверждая, что конкретного порога нет."}
+{"question_id": "test_041", "variant": "llm_only", "correct": 0, "reason": "Не указан требуемый порог в 60 баллов для платного поступления."}
+{"question_id": "test_042", "variant": "bm25_rag", "correct": 0, "reason": "Модель добавляет неверную расшифровку «PR (Продажи)», искажающую одно из трёх направлений в ответе."}
+{"question_id": "test_042", "variant": "e5_rag", "correct": 0, "reason": "Журналистика и PR объединены в один пункт. Модель начинает перечислять третье направление «Мультим…», которого нет в эталоне."}
+{"question_id": "test_042", "variant": "llm_only", "correct": 0, "reason": "Приведены три других направления: социальные науки, культурология и политология вместо журналистики, PR и издательского дела."}
+{"question_id": "test_043", "variant": "bm25_rag", "correct": 1, "reason": "Оба языка обучения указаны правильно: казахский и английский."}
+{"question_id": "test_043", "variant": "e5_rag", "correct": 1, "reason": "Английский и казахский правильно названы языками обучения."}
+{"question_id": "test_043", "variant": "llm_only", "correct": 0, "reason": "Модель говорит о знании английского для поступления. Она не сообщает языки обучения и не называет казахский."}
+{"question_id": "test_044", "variant": "bm25_rag", "correct": 1, "reason": "Правильно названо 130 ECTS."}
+{"question_id": "test_044", "variant": "e5_rag", "correct": 1, "reason": "Объём программы указан точно, 130 ECTS."}
+{"question_id": "test_044", "variant": "llm_only", "correct": 0, "reason": "Указано 120 ECTS вместо 130 ECTS."}
+{"question_id": "test_045", "variant": "bm25_rag", "correct": 1, "reason": "Дистанционный формат указан верно."}
+{"question_id": "test_045", "variant": "e5_rag", "correct": 0, "reason": "Формат указан верно, но степень по родственной специальности ошибочно названа общим условием поступления."}
+{"question_id": "test_045", "variant": "llm_only", "correct": 0, "reason": "Назван очный формат вместо дистанционного."}
+{"question_id": "test_046", "variant": "bm25_rag", "correct": 0, "reason": "Ответ подменяет объём докторантуры объёмом бакалавриата."}
+{"question_id": "test_046", "variant": "e5_rag", "correct": 1, "reason": "Правильно указано 180 ECTS."}
+{"question_id": "test_046", "variant": "llm_only", "correct": 0, "reason": "Указано отсутствие сведений вместо 180 ECTS."}
+{"question_id": "test_047", "variant": "bm25_rag", "correct": 1, "reason": "Оба предмета комплексного тестирования указаны точно."}
+{"question_id": "test_047", "variant": "e5_rag", "correct": 0, "reason": "Модель отрицает наличие перечня и не называет оба предмета."}
+{"question_id": "test_047", "variant": "llm_only", "correct": 0, "reason": "Названы два иностранных языка вместо педагогики и профессионально-ориентированного языка."}
+{"question_id": "test_048", "variant": "bm25_rag", "correct": 1, "reason": "Правильно указана степень «Бакалавр педагогики»."}
+{"question_id": "test_048", "variant": "e5_rag", "correct": 1, "reason": "Верная степень, дополнительный срок соответствует источнику."}
+{"question_id": "test_048", "variant": "llm_only", "correct": 0, "reason": "Назван уровень бакалавриата без квалификации «Бакалавр педагогики»."}
+{"question_id": "test_049", "variant": "bm25_rag", "correct": 1, "reason": "Математика и информатика указаны верно."}
+{"question_id": "test_049", "variant": "e5_rag", "correct": 1, "reason": "Оба профильных предмета указаны правильно."}
+{"question_id": "test_049", "variant": "llm_only", "correct": 0, "reason": "Ответ не содержит ни одного предмета."}
+{"question_id": "test_050", "variant": "bm25_rag", "correct": 1, "reason": "Названы математика и физика."}
+{"question_id": "test_050", "variant": "e5_rag", "correct": 1, "reason": "Оба предмета из карточки перечислены верно."}
+{"question_id": "test_050", "variant": "llm_only", "correct": 0, "reason": "Дисциплины учебной программы подменяют профильные предметы при поступлении."}
+{"question_id": "test_051", "variant": "bm25_rag", "correct": 1, "reason": "Есть срок, рабочие дни, часы выдачи и Advising Desk."}
+{"question_id": "test_051", "variant": "e5_rag", "correct": 1, "reason": "Указаны все три условия выдачи."}
+{"question_id": "test_051", "variant": "llm_only", "correct": 0, "reason": "Срок частично совпал, но время и место выдачи отсутствуют, а отправка по адресу выдумана."}
+{"question_id": "test_052", "variant": "bm25_rag", "correct": 0, "reason": "Указано 3–5 рабочих дней вместо срока до трёх рабочих дней."}
+{"question_id": "test_052", "variant": "e5_rag", "correct": 0, "reason": "Путь в портал верный, но текст обрывается до срока и сведений о загрузке."}
+{"question_id": "test_052", "variant": "llm_only", "correct": 0, "reason": "Названо неверное подразделение, загрузка из портала не описана."}
+{"question_id": "test_053", "variant": "bm25_rag", "correct": 0, "reason": "Срок верный, но к QR-форме добавлен не предусмотренный инструкцией путь через Online Services."}
+{"question_id": "test_053", "variant": "e5_rag", "correct": 0, "reason": "Ответ упоминает точный срок, но отрицает применение этого срока к подаче в ЦОО."}
+{"question_id": "test_053", "variant": "llm_only", "correct": 0, "reason": "Вместо правила о трёх рабочих днях предложено уточнить индивидуальный срок."}
+{"question_id": "test_054", "variant": "bm25_rag", "correct": 0, "reason": "Срок верный, но пропущено уведомление по электронной почте."}
+{"question_id": "test_054", "variant": "e5_rag", "correct": 0, "reason": "Срок верный, но пропущено уведомление по электронной почте."}
+{"question_id": "test_054", "variant": "llm_only", "correct": 0, "reason": "Срок оценён приблизительно, обязательное по ключу уведомление по почте отсутствует."}
+{"question_id": "test_055", "variant": "bm25_rag", "correct": 0, "reason": "Способ и срок названы, бесплатность пропущена."}
+{"question_id": "test_055", "variant": "e5_rag", "correct": 0, "reason": "Способ и срок названы, ответ оборвался до сведений о стоимости."}
+{"question_id": "test_055", "variant": "llm_only", "correct": 0, "reason": "Неверный способ подачи, срок не указан."}
+{"question_id": "test_056", "variant": "bm25_rag", "correct": 0, "reason": "Модель не назвала Helpdesk и его адрес."}
+{"question_id": "test_056", "variant": "e5_rag", "correct": 0, "reason": "Предложена почта карьерной службы вместо Helpdesk."}
+{"question_id": "test_056", "variant": "llm_only", "correct": 0, "reason": "Предложено подразделение поддержки без адреса университетского Helpdesk."}
+{"question_id": "test_057", "variant": "bm25_rag", "correct": 0, "reason": "Указан запрет, текст обрывается до последствий трёх AW."}
+{"question_id": "test_057", "variant": "e5_rag", "correct": 0, "reason": "Пропущено отчисление после трёх AW."}
+{"question_id": "test_057", "variant": "llm_only", "correct": 0, "reason": "Запрет пересдачи указан, но нет правила об отчислении и неверно расшифровано AW."}
+{"question_id": "test_058", "variant": "bm25_rag", "correct": 0, "reason": "Диапазон верный, право на пересдачу не сформулировано."}
+{"question_id": "test_058", "variant": "e5_rag", "correct": 1, "reason": "Правильно указаны диапазон 25–49 и право на повторную пересдачу."}
+{"question_id": "test_058", "variant": "llm_only", "correct": 0, "reason": "Неверны диапазон оценки и право на повторную пересдачу."}
+{"question_id": "test_059", "variant": "bm25_rag", "correct": 1, "reason": "Правильно сопоставлены 50% с Early и 100% с Late Withdrawal."}
+{"question_id": "test_059", "variant": "e5_rag", "correct": 0, "reason": "Ответ называет значения, но дважды утверждает, что размер оплаты Early Withdrawal неизвестен."}
+{"question_id": "test_059", "variant": "llm_only", "correct": 0, "reason": "Оба процента оплаты отсутствуют."}
+{"question_id": "test_060", "variant": "bm25_rag", "correct": 0, "reason": "Кнопка и баланс указаны, но пропущено автоматическое списание и неверно расшифровано FX."}
+{"question_id": "test_060", "variant": "e5_rag", "correct": 0, "reason": "Назван раздел баланса, но кнопка и автоматическое списание пропущены."}
+{"question_id": "test_060", "variant": "llm_only", "correct": 0, "reason": "Неверно истолковано FX. Кнопка, проверка баланса и автоматическое списание отсутствуют."}
+{"question_id": "test_061", "variant": "bm25_rag", "correct": 1, "reason": "Прямо сказано о повторном изучении предмета в летнем семестре."}
+{"question_id": "test_061", "variant": "e5_rag", "correct": 0, "reason": "Предложена пересдача и упомянуто AW вместо повторного обучения летом."}
+{"question_id": "test_061", "variant": "llm_only", "correct": 0, "reason": "Предложена повторная сдача с разрешением вместо повторного изучения летом."}
+{"question_id": "test_062", "variant": "bm25_rag", "correct": 0, "reason": "Вместо процедуры из FAQ модель предлагает проверить письма, официальные шаги не названы."}
+{"question_id": "test_062", "variant": "e5_rag", "correct": 0, "reason": "Начало верное, но ответ обрывается до повторного открытия портала."}
+{"question_id": "test_062", "variant": "llm_only", "correct": 0, "reason": "Предложено вручную менять портфолио, официальный порядок отсутствует."}
+{"question_id": "test_063", "variant": "bm25_rag", "correct": 0, "reason": "Названы только платные периоды, оба бесплатных периода пропущены."}
+{"question_id": "test_063", "variant": "e5_rag", "correct": 1, "reason": "Указаны регистрация и Add and Drop."}
+{"question_id": "test_063", "variant": "llm_only", "correct": 0, "reason": "Первые два семестра подменяют два периода в расписании."}
+{"question_id": "test_064", "variant": "bm25_rag", "correct": 0, "reason": "Все курсы названы платными, но утверждение об отсутствии ретейков летом противоречит FAQ."}
+{"question_id": "test_064", "variant": "e5_rag", "correct": 1, "reason": "Указано общее правило, что все летние курсы платные."}
+{"question_id": "test_064", "variant": "llm_only", "correct": 0, "reason": "Отсутствие сведений подменяет правило об оплате всех летних курсов."}
+{"question_id": "test_065", "variant": "bm25_rag", "correct": 1, "reason": "Прямо указаны последняя оценка и прохождение всего курса."}
+{"question_id": "test_065", "variant": "e5_rag", "correct": 0, "reason": "Прохождение всего курса дано как рекомендация при желании улучшить оценку, а не как обязательное условие."}
+{"question_id": "test_065", "variant": "llm_only", "correct": 0, "reason": "Указано прохождение курса, но не сказано, что выставляется последняя оценка."}
+{"question_id": "test_066", "variant": "bm25_rag", "correct": 1, "reason": "Названы порог 70 баллов и требование по каждому предмету."}
+{"question_id": "test_066", "variant": "e5_rag", "correct": 1, "reason": "Порог для каждого предмета указан, пояснение подтверждает, что результат ниже 70 не подходит."}
+{"question_id": "test_066", "variant": "llm_only", "correct": 0, "reason": "Минимум 70 баллов и требование по каждому предмету отсутствуют."}
+{"question_id": "test_067", "variant": "bm25_rag", "correct": 1, "reason": "Верно сопоставлены обе сессии и оба периода приостановки."}
+{"question_id": "test_067", "variant": "e5_rag", "correct": 1, "reason": "Названы оба точных периода, ответ на заданный вопрос дан полностью."}
+{"question_id": "test_067", "variant": "llm_only", "correct": 0, "reason": "Месяцы для обеих сессий отсутствуют."}
+{"question_id": "test_068", "variant": "bm25_rag", "correct": 1, "reason": "Прямо сказано, что выплаты сохраняются независимо от результатов сессии."}
+{"question_id": "test_068", "variant": "e5_rag", "correct": 1, "reason": "Верно указано, что потеря стипендии не прекращает выплаты на проезд."}
+{"question_id": "test_068", "variant": "llm_only", "correct": 0, "reason": "Ответ противоречив и не подтверждает сохранение выплат по правилу ЦОО."}
+{"question_id": "test_069", "variant": "bm25_rag", "correct": 0, "reason": "Общее правило о выплатах ошибочно распространено на выпускников."}
+{"question_id": "test_069", "variant": "e5_rag", "correct": 0, "reason": "Фраза об исключении оборвалась до указания курсов, добавлено неверное условие об успешном завершении семестров."}
+{"question_id": "test_069", "variant": "llm_only", "correct": 0, "reason": "Нет ответа о летних выплатах для выпускных курсов."}
+{"question_id": "test_070", "variant": "bm25_rag", "correct": 0, "reason": "Назван сентябрь, но далее ответ противоречит ему в описании проваленного весной предмета."}
+{"question_id": "test_070", "variant": "e5_rag", "correct": 1, "reason": "Указан осенний период с сентября по январь после летней пересдачи."}
+{"question_id": "test_070", "variant": "llm_only", "correct": 0, "reason": "Не назван срок восстановления с сентября, изменено условие о пересдаче летом."}
+{"question_id": "test_071", "variant": "bm25_rag", "correct": 0, "reason": "Ориентационная неделя ошибочно начинается 25 августа вместо 26-го."}
+{"question_id": "test_071", "variant": "e5_rag", "correct": 0, "reason": "Первый день указан на сутки раньше эталонной даты."}
+{"question_id": "test_071", "variant": "llm_only", "correct": 0, "reason": "Отказ без обеих дат."}
+{"question_id": "test_072", "variant": "bm25_rag", "correct": 0, "reason": "Указан период с июня по июль вместо 26 августа — 1 сентября."}
+{"question_id": "test_072", "variant": "e5_rag", "correct": 0, "reason": "Взяты январские даты другого семестра вместо осенней регистрации."}
+{"question_id": "test_072", "variant": "llm_only", "correct": 0, "reason": "Период регистрации не назван."}
+{"question_id": "test_073", "variant": "bm25_rag", "correct": 0, "reason": "Отказ без календарной даты."}
+{"question_id": "test_073", "variant": "e5_rag", "correct": 1, "reason": "Названа точная дата начала, 1 сентября 2026 года."}
+{"question_id": "test_073", "variant": "llm_only", "correct": 0, "reason": "Дата начала занятий не названа."}
+{"question_id": "test_074", "variant": "bm25_rag", "correct": 0, "reason": "Вместо даты 12 декабря дано предположение о мае или июне."}
+{"question_id": "test_074", "variant": "e5_rag", "correct": 0, "reason": "Точная дата процитирована, но ответ прямо отрицает её применимость к осеннему теоретическому обучению и подменяет его окончанием семестра."}
+{"question_id": "test_074", "variant": "llm_only", "correct": 0, "reason": "Отказ назвать дату из календаря."}
+{"question_id": "test_075", "variant": "bm25_rag", "correct": 1, "reason": "Начало и конец сессии указаны точно, 14–26 декабря 2026 года."}
+{"question_id": "test_075", "variant": "e5_rag", "correct": 0, "reason": "Конец зимней сессии перенесён на 4 января вместо 26 декабря."}
+{"question_id": "test_075", "variant": "llm_only", "correct": 0, "reason": "Модель отказалась назвать даты зимней сессии."}
+{"question_id": "test_076", "variant": "bm25_rag", "correct": 0, "reason": "Модель отказалась назвать обе даты зимних каникул."}
+{"question_id": "test_076", "variant": "e5_rag", "correct": 0, "reason": "Модель не нашла ни одной границы периода."}
+{"question_id": "test_076", "variant": "llm_only", "correct": 0, "reason": "Не названы начало и конец каникул."}
+{"question_id": "test_077", "variant": "bm25_rag", "correct": 0, "reason": "Указан неверный период и не сказано, что нужно оплатить заранее."}
+{"question_id": "test_077", "variant": "e5_rag", "correct": 0, "reason": "Нет интервала подачи после зимней сессии и требования об оплате заранее."}
+{"question_id": "test_077", "variant": "llm_only", "correct": 0, "reason": "Заявочные даты отсутствуют, ошибочно предложена оплата после подачи."}
+{"question_id": "test_078", "variant": "bm25_rag", "correct": 0, "reason": "Указаны 14–15 января вместо 11–13 января."}
+{"question_id": "test_078", "variant": "e5_rag", "correct": 1, "reason": "Правильно назван период 11–13 января 2027 года."}
+{"question_id": "test_078", "variant": "llm_only", "correct": 0, "reason": "Нет дат пересдач после зимней сессии."}
+{"question_id": "test_079", "variant": "bm25_rag", "correct": 0, "reason": "Модель не назвала дату начала весенних занятий."}
+{"question_id": "test_079", "variant": "e5_rag", "correct": 0, "reason": "Дата анкетирования 8 марта выдана за начало занятий 18 января."}
+{"question_id": "test_079", "variant": "llm_only", "correct": 0, "reason": "Названо 1 марта вместо 18 января."}
+{"question_id": "test_080", "variant": "bm25_rag", "correct": 1, "reason": "Обе даты верны, календарный год однозначен из указанного учебного года."}
+{"question_id": "test_080", "variant": "e5_rag", "correct": 1, "reason": "Назван правильный период летнего семестра."}
+{"question_id": "test_080", "variant": "llm_only", "correct": 0, "reason": "Интервал летнего обучения не назван."}
+{"question_id": "test_081", "variant": "bm25_rag", "correct": 1, "reason": "Рекомендация пройти языковой курс или программу в университете передана точно."}
+{"question_id": "test_081", "variant": "e5_rag", "correct": 0, "reason": "Предложено подать рекомендацию, языковой курс или программа отсутствуют."}
+{"question_id": "test_081", "variant": "llm_only", "correct": 0, "reason": "Подготовка к международным экзаменам подменяет языковой курс или программу университета."}
+{"question_id": "test_082", "variant": "bm25_rag", "correct": 0, "reason": "Охват скидки указан, но ответ обрывается до обязательного условия о полном прайсе."}
+{"question_id": "test_082", "variant": "e5_rag", "correct": 0, "reason": "Ответ обрывается без правила об основной стоимости и полном прайсе на исключения."}
+{"question_id": "test_082", "variant": "llm_only", "correct": 0, "reason": "Льготы ошибочно распространены на все перечисленные позиции."}
+{"question_id": "test_083", "variant": "bm25_rag", "correct": 1, "reason": "Указаны шесть консультаций за семестр для студента или сотрудника."}
+{"question_id": "test_083", "variant": "e5_rag", "correct": 0, "reason": "Частота и продолжительность курса подменяют лимит шести консультаций за семестр."}
+{"question_id": "test_083", "variant": "llm_only", "correct": 0, "reason": "Конкретное количество консультаций не названо."}
+{"question_id": "test_084", "variant": "bm25_rag", "correct": 1, "reason": "Оба продукта указаны верно."}
+{"question_id": "test_084", "variant": "e5_rag", "correct": 1, "reason": "Указаны туалетная бумага и бумажные полотенца."}
+{"question_id": "test_084", "variant": "llm_only", "correct": 0, "reason": "Модель отказалась назвать продукты переработки."}
+{"question_id": "test_085", "variant": "bm25_rag", "correct": 1, "reason": "Школа образования и гуманитарных наук названа ответственной. Оговорка касается прямого указания источника."}
+{"question_id": "test_085", "variant": "e5_rag", "correct": 1, "reason": "Названа Школа образования и гуманитарных наук."}
+{"question_id": "test_085", "variant": "llm_only", "correct": 0, "reason": "Ответственное подразделение не названо."}
+{"question_id": "test_086", "variant": "bm25_rag", "correct": 0, "reason": "Общее финансирование студенческих мероприятий не включает обязательное указание социальных проектов и клубов."}
+{"question_id": "test_086", "variant": "e5_rag", "correct": 0, "reason": "Предложены программы, отдых и питание вместо социальных проектов и поддержки студенческих организаций."}
+{"question_id": "test_086", "variant": "llm_only", "correct": 0, "reason": "Названы проекты в общем виде, пропущены социальные проекты и поддержка клубов."}
+{"question_id": "test_087", "variant": "bm25_rag", "correct": 1, "reason": "Оба адресата и оба канала указаны, пояснение о документах согласуется с источником."}
+{"question_id": "test_087", "variant": "e5_rag", "correct": 1, "reason": "Указаны центр или специалисты, электронная почта или визит в офис."}
+{"question_id": "test_087", "variant": "llm_only", "correct": 0, "reason": "Ссылка-заглушка не указывает подразделение и допустимые способы обращения."}
+{"question_id": "test_088", "variant": "bm25_rag", "correct": 0, "reason": "Подставлены критерии других видов помощи вместо платного обучения и отсутствия грантов."}
+{"question_id": "test_088", "variant": "e5_rag", "correct": 0, "reason": "Перечислены иные критерии и категории вместо обоих условий конкурса."}
+{"question_id": "test_088", "variant": "llm_only", "correct": 0, "reason": "Круг участников неправомерно расширен, условия об оплате и отсутствии гранта пропущены."}
+{"question_id": "test_089", "variant": "bm25_rag", "correct": 1, "reason": "Точно названа общая стоимость проживания и питания 569 500 тенге за семестр."}
+{"question_id": "test_089", "variant": "e5_rag", "correct": 0, "reason": "Сумма 552 500 тенге без питания подменяет требуемую общую стоимость."}
+{"question_id": "test_089", "variant": "llm_only", "correct": 0, "reason": "Стоимость за семестр не названа."}
+{"question_id": "test_090", "variant": "bm25_rag", "correct": 1, "reason": "Верно указана ежегодная ярмарка вакансий."}
+{"question_id": "test_090", "variant": "e5_rag", "correct": 1, "reason": "Указана точная периодичность, один раз в год."}
+{"question_id": "test_090", "variant": "llm_only", "correct": 0, "reason": "Указано проведение раз в два года вместо ежегодного."}
+{"question_id": "test_091", "variant": "bm25_rag", "correct": 0, "reason": "Формулировка «не менее 3,0» меняет строгое неравенство и допускает ровно 3,0."}
+{"question_id": "test_091", "variant": "e5_rag", "correct": 0, "reason": "Модель процитировала требование «выше 3,0», но ответила, что ровно 3,0 подходит."}
+{"question_id": "test_091", "variant": "llm_only", "correct": 0, "reason": "Допущено, что ровно 3,0 может подходить, хотя порог строгий."}
+{"question_id": "test_092", "variant": "bm25_rag", "correct": 0, "reason": "Ответ обрывается до полного перечня, назван только GRE."}
+{"question_id": "test_092", "variant": "e5_rag", "correct": 0, "reason": "Модель успела назвать GRE и GMAT, но не IELTS и TOEFL."}
+{"question_id": "test_092", "variant": "llm_only", "correct": 0, "reason": "Ответ обрывается после GRE и GMAT, отсутствуют IELTS и TOEFL."}
+{"question_id": "test_093", "variant": "bm25_rag", "correct": 0, "reason": "Число комнат на этаже верное, но четыре места в комнате пропущены, добавлено ошибочное общее число мест."}
+{"question_id": "test_093", "variant": "e5_rag", "correct": 0, "reason": "Оба требуемых числа присутствуют, но добавлена неверная общая вместимость 250 мест."}
+{"question_id": "test_093", "variant": "llm_only", "correct": 0, "reason": "Количество комнат и мест в каждой не указано, описание общежития неполное."}
+{"question_id": "test_094", "variant": "bm25_rag", "correct": 0, "reason": "Учёба и исследования указаны, пропущено знакомство с международной академической жизнью."}
+{"question_id": "test_094", "variant": "e5_rag", "correct": 0, "reason": "Упомянуты учёба и исследования, третья возможность из эталона отсутствует."}
+{"question_id": "test_094", "variant": "llm_only", "correct": 0, "reason": "Названа учёба за рубежом, но нет исследований и знакомства с академической жизнью партнёров."}
+{"question_id": "test_095", "variant": "bm25_rag", "correct": 0, "reason": "Названы химия и математика вместо четырёх направлений клубов."}
+{"question_id": "test_095", "variant": "e5_rag", "correct": 0, "reason": "Ответ перечисляет спорт и лидерство с творческим развитием, но обрывается до благотворительности и образования."}
+{"question_id": "test_095", "variant": "llm_only", "correct": 0, "reason": "Полный список отсутствует, направления подменены общими категориями."}
+{"question_id": "test_096", "variant": "bm25_rag", "correct": 1, "reason": "Первая помощь названа целью обучения студентов."}
+{"question_id": "test_096", "variant": "e5_rag", "correct": 0, "reason": "Ответ обрывается на слове «оказанию» до указания первой помощи."}
+{"question_id": "test_096", "variant": "llm_only", "correct": 0, "reason": "Цель клуба не названа."}
+{"question_id": "test_097", "variant": "bm25_rag", "correct": 1, "reason": "Правильно назван Департамент контроля качества."}
+{"question_id": "test_097", "variant": "e5_rag", "correct": 0, "reason": "Департамент контроля качества подменён Центром обслуживания обучающихся."}
+{"question_id": "test_097", "variant": "llm_only", "correct": 0, "reason": "Совместно работающее подразделение не названо."}
+{"question_id": "test_098", "variant": "bm25_rag", "correct": 0, "reason": "Защита прав указана, но представительство университета отдельно не названо."}
+{"question_id": "test_098", "variant": "e5_rag", "correct": 1, "reason": "Указаны правовая защита, представительство и защита интересов в судах и других органах."}
+{"question_id": "test_098", "variant": "llm_only", "correct": 0, "reason": "Перечислены консультации и анализ, нет представительства и защиты прав университета в органах."}
+{"question_id": "test_099", "variant": "bm25_rag", "correct": 0, "reason": "За год открытия принят 2020 год из другого события хронологии."}
+{"question_id": "test_099", "variant": "e5_rag", "correct": 1, "reason": "Назван 1996 год, как на странице «О нас»."}
+{"question_id": "test_099", "variant": "llm_only", "correct": 0, "reason": "Назван 2003 год вместо 1996-го."}
+{"question_id": "test_100", "variant": "bm25_rag", "correct": 0, "reason": "Педагогический метод CLIL подменяет оффлайн и онлайн форматы."}
+{"question_id": "test_100", "variant": "e5_rag", "correct": 1, "reason": "Названы занятия оффлайн и онлайн."}
+{"question_id": "test_100", "variant": "llm_only", "correct": 0, "reason": "Оба способа проведения занятий отсутствуют."}

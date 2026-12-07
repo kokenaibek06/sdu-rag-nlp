@@ -1,0 +1,43 @@
+{
+  "split": "test",
+  "questions": 100,
+  "documents": 79,
+  "chunks": 441,
+  "snapshot_date": "2026-12-05",
+  "shared_config": {
+    "chunk_words": 200,
+    "overlap_words": 40
+  },
+  "bm25_config": {
+    "k1": 1.2,
+    "b": 0.75
+  },
+  "e5_config": {
+    "model": "intfloat/multilingual-e5-base",
+    "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+    "dimension": 768,
+    "max_tokens": 512,
+    "batch_size": 16,
+    "device": "cpu",
+    "truncated_passages": 22,
+    "truncated_test_questions": 0
+  },
+  "source_hashes": {
+    "corpus": "457c71d6423d259347f52dd4524a959a8526019e3b5619e5bd8bb38501616f09",
+    "test_questions": "d3b6012e4bda2d2d60b8466271ca97345523a00e1dbbb1c83d11af42bd9ea5fa",
+    "passages": "26728c3fcb6462aac5e157a148ba8761e03b46508f76750567a9e9528fd963ae",
+    "dev_embedding_vectors": "66856e60d09cef3831661fd38963dccf23e787af5306b706a34e870782fe51ef",
+    "dev_indexing_code": "e776364c7bc5928d56a6200b84eb40409641e802c9edcffcc33339477712ee07",
+    "dev_e5_encoder": "2985787c6620fbe32d08db74616533dd9080009ab356cacf7993c3555b280581"
+  },
+  "output_hashes": {
+    "bm25_test_rankings.jsonl": "c2ac5ec890b38f922a3bb27daeb1203af0e95b928d2fbe070f08b309cba1d3f6",
+    "e5_test_rankings.jsonl": "176548edbefa979dde1d8d20bfbb5c33ae43637dc2007940ef175fa27971f55c"
+  },
+  "verification": {
+    "dev_top_5_replayed": true,
+    "e5_passage_cache_verified": true,
+    "test_answer_key_loaded": false,
+    "top_5_chunks_match_corpus": true
+  }
+}

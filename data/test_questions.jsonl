@@ -1,0 +1,100 @@
+{"question_id": "test_001", "question": "Какую академическую степень присваивают выпускнику бакалавриата «Биология» в SDU?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_002", "question": "Сколько лет длится бакалавриат «Дошкольное обучение и воспитание»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_003", "question": "Какой уровень и вид степени указаны для бакалавриата «Два иностранных языка»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_004", "question": "Сколько ECTS указано для докторантуры «Иностранный язык: два иностранных языка»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_005", "question": "Какие два предмета комплексного тестирования перечислены в карточке магистратуры «Экономика»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_006", "question": "Какова продолжительность магистратуры «Финансовая математика» в месяцах и семестрах?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_007", "question": "Какая степень указана для магистратуры по физике, ориентированной на педагогическую подготовку?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_008", "question": "Какой пороговый балл для платного поступления указан в карточке бакалавриата «Физика»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_009", "question": "Какой пороговый балл на грант указан на странице бакалавриата «Химия»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_010", "question": "Каков объем магистратуры «Химия (педагогика)» в ECTS?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_011", "question": "Какой уровень английского требуется по карточке бакалавриата «Информационные системы»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_012", "question": "На каком языке проходит обучение в магистратуре «Информатика и цифровая педагогика»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_013", "question": "Указано ли требование к уровню английского языка для бакалавриата «История»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_014", "question": "Сколько ECTS предусмотрено в бакалавриате «Казахский язык и литература»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_015", "question": "Как в бакалавриате «Компьютерные науки» можно заменить элективы работой через Beta Career: в каком семестре, на какой срок и в каких двух форматах?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_016", "question": "Какая степень указана в карточке PhD-программы «Компьютерные науки»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_017", "question": "Какой объем ECTS указан для магистратуры «Компьютерные науки»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_018", "question": "Можно ли совмещать очные и онлайн-занятия на магистратуре «Менеджмент»: какой формат указан в карточке?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_019", "question": "Какие профильные предметы КТ указаны для магистратуры «Менеджмент в образовании»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_020", "question": "Какие профильные предметы указаны для бакалавриата «Математическое и компьютерное моделирование»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_021", "question": "Какие родственные специальности перечислены для докторантуры «Математика» научного направления?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_022", "question": "Сколько лет учатся в магистратуре «Математика» научного направления?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_023", "question": "Какой пороговый балл на грант указан для бакалавриата «Математика (научная)»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_024", "question": "Сколько лет длится докторантура «Математика (педагогика)»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_025", "question": "На каком языке ведется магистратура «Математика (педагогика)»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_026", "question": "Какую степень присваивают выпускнику бакалавриата по математике педагогического направления?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_027", "question": "Сколько месяцев и семестров длится магистратура «Наука о данных»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_028", "question": "Нужен ли определенный уровень английского по карточке бакалавриата «Педагогика и методика начального обучения»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_029", "question": "Какой вид степени указан для бакалавриата «Педагогика и психология»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_030", "question": "Какой пороговый балл для платного поступления указан на странице бакалавриата «Переводческое дело»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_031", "question": "На какой филологической основе построена программа бакалавриата «Прикладная филология» и к какой работе с текстами она готовит?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_032", "question": "Какая степень указана в карточке бакалавриата «Программная инженерия»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_033", "question": "Какой пороговый балл на грант указан для бакалавриата «Диджитал маркетинг»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_034", "question": "Сколько ECTS указано в бакалавриате «Экономика»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_035", "question": "Какова продолжительность обучения в бакалавриате «Финансы»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_036", "question": "Какой пороговый балл для платного поступления указан для бакалавриата «Менеджмент»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_037", "question": "Какой уровень английского указан для поступления на бакалавриат «Международные отношения»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_038", "question": "Какую степень присваивает бакалавриат «Мультимедиа и телевизионная журналистика»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_039", "question": "Как называется степень выпускника бакалавриата «Прикладная психология»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_040", "question": "Есть ли требование к уровню английского в карточке бакалавриата «Прикладное право»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_041", "question": "Какой пороговый балл для платного поступления указан для бакалавриата «Учет и аудит»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_042", "question": "Какие три родственных направления перечислены для магистратуры «Медиа исследования и журналистика»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_043", "question": "Какие языки обучения указаны в магистратуре «Медиаменеджмент и PR»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_044", "question": "Какой объем ECTS указан для магистратуры «Международное бизнес право»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_045", "question": "Какой формат обучения заявлен для магистратуры «Проектное управление»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_046", "question": "Сколько ECTS указано для докторантуры «Менеджмент»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_047", "question": "Какие два предмета КТ перечислены для магистратуры «Иностранный язык: два иностранных языка»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_048", "question": "Какую степень присваивают на бакалавриате «Информатика» педагогического направления?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_049", "question": "Какие профильные предметы указаны на странице бакалавриата «Мультимедийные науки»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_050", "question": "Какие профильные предметы указаны в карточке бакалавриата «Статистика и наука о данных»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_051", "question": "Через сколько рабочих дней готова ID-карта студента и в какие часы ее можно забрать?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_052", "question": "Где заказать онлайн-справку с QR-кодом и цифровой подписью и сколько рабочих дней занимает ее получение?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_053", "question": "Мне выдали медицинскую справку. В какой срок по инструкции ЦОО нужно сдать ее вместе с заявлением?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_054", "question": "Выпускник заказал архивную справку или академический транскрипт. Каков срок готовности после принятия заявки?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_055", "question": "Как запросить дубликат диплома, сколько рабочих дней его готовят и платно ли это?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_056", "question": "На студенческом портале техническая ошибка. Куда инструкция ЦОО предлагает отправить заявку?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_057", "question": "Разрешена ли пересдача FX по дисциплине с оценкой AW и что указано о трех оценках AW?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_058", "question": "При каком диапазоне итоговой оценки по дисциплине выставляется FX и какое право это дает?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_059", "question": "После Add/Drop сколько стоит отказ от предмета в Early Withdrawal и Late Withdrawal?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_060", "question": "Что нужно сделать на портале для заявки на FX и какое условие по балансу следует проверить?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_061", "question": "Что, по FAQ ЦОО, происходит, если студент пропустил FX?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_062", "question": "Преподаватель не успел выставить FX до закрытия портала. Какой порядок действий описан в FAQ?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_063", "question": "В какие периоды студент может отказаться от дисциплины без оплаты?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_064", "question": "Предусмотрены ли бесплатные курсы в летнем семестре по FAQ ЦОО?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_065", "question": "Если после Upgrade оценка оказалась ниже прежней, какую оценку выставят и нужно ли проходить весь курс?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_066", "question": "Какой минимальный результат нужен по каждому предмету, чтобы сохранить стипендию согласно FAQ ЦОО?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_067", "question": "На какие месяцы прекращаются выплаты стипендии при ее потере в зимнюю сессию, а на какие — при потере в весеннюю?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_068", "question": "Если я потерял стипендию по итогам сессии, сохраняются ли выплаты на проезд?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_069", "question": "Предусмотрена ли летняя выплата на проезд выпускникам бакалавриата 4-го курса и магистратуры 2-го курса?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_070", "question": "Если предмет был провален весной, но летом пересдан на 70 и выше, когда по FAQ восстановят стипендию?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_071", "question": "Когда проходит ориентационная неделя для первокурсников осенью 2026 года?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_072", "question": "В какой период первокурсники бакалавриата, магистратуры и докторантуры регистрируются на осенние дисциплины 2026 года?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_073", "question": "Какую дату начала теоретического обучения указывает календарь для осеннего семестра 2026 года?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_074", "question": "Когда заканчивается теоретическое обучение осеннего семестра 2026 года?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_075", "question": "На какие даты назначена зимняя сессия в 2026–2027 учебном году?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_076", "question": "Каковы даты зимних каникул между осенним и весенним семестрами 2026–2027 учебного года?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_077", "question": "Когда подаются заявки на FX после зимней сессии 2026 года и когда нужно произвести оплату?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_078", "question": "На какие дни назначены пересдачи FX после зимней сессии 2026 года?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_079", "question": "Когда начинается теоретическое обучение весеннего семестра 2027 года?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_080", "question": "Какой период обучения в летнем семестре указан для бакалавров, магистрантов и докторантов в 2026–2027 учебном году?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_081", "question": "Что рекомендует страница для иностранных абитуриентов, если владение языком не соответствует требованиям?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_082", "question": "Распространяются ли льготы на обучение, перечисленные на странице приема 2026–2027, на Retake/Upgrade, общежитие и питание?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_083", "question": "Сколькими консультациями психолога может воспользоваться студент или сотрудник SDU за семестр по странице центра?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_084", "question": "Во что команда Enactus SDU перерабатывает макулатуру учебных заведений совместно с партнерскими фабриками?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_085", "question": "Какая школа SDU отвечает за программу сертификатов IB для педагогов?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_086", "question": "Для чего, согласно странице «Студенческий фонд», предназначен студенческий взнос?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_087", "question": "Куда студенту обратиться, чтобы запросить адаптацию условий обучения из-за особых потребностей?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_088", "question": "Кто может участвовать в конкурсе «Грант за обучение» по FAQ Грант офиса?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_089", "question": "Какова общая стоимость проживания и питания в Студенческом доме за один семестр в 2026–2027 учебном году?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_090", "question": "Как часто, согласно странице департамента карьеры, проводится ярмарка вакансий?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_091", "question": "Подойдет ли GPA ровно 3,0 для академической версии Beta career согласно ее странице?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_092", "question": "К каким четырем вступительным тестам помогает готовиться департамент карьерных и академических возможностей?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_093", "question": "Сколько комнат расположено на каждом этаже мужского общежития и сколько студенческих мест в каждой?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_094", "question": "Какие возможности академической мобильности для сотрудников описывает Офис международных отношений?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_095", "question": "По каким четырем направлениям работают студенческие клубы согласно странице Социального департамента?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_096", "question": "Какова основная цель независимого клуба Красного Полумесяца в SDU по странице клубов?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_097", "question": "С каким подразделением Учебно-методический центр совместно оценивает учебные процессы и качество обучения?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_098", "question": "Какую функцию выполняет Юридический департамент при рассмотрении правовых вопросов в судах и других органах?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_099", "question": "В каком году, согласно хронологии на странице «О нас», открылся Университет SDU?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}
+{"question_id": "test_100", "question": "Какие два способа проведения занятий указаны в формате магистратуры «Биология»?", "language": "ru", "corpus_snapshot_date": "2026-12-05"}

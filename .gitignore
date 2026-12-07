@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+replay_qwen/
+replay_search/
+reports_checked/
+sdu_rag_final_data/
+*.safetensors
